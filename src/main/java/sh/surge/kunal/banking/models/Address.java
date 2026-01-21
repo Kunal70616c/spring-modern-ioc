@@ -11,7 +11,10 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 @Component
-//@Scope("prototype")
+//@Scope("prototype") // prototype scope is used to create a new instance of the bean every time it is requested
+// default scope is singleton
+// prototype scope is used to create a new instance of the bean every time it is requested
+// singleton scope is used to create a single instance of the bean and reuse it
 
 public class Address {
 	private String doorNo;

@@ -20,8 +20,8 @@ public class Customer {
     @Autowired
     @Qualifier("homeAddress") // Qualifier Annotation used to specify which bean to inject
     protected Address address;
-    @Autowired
-    @Qualifier("savingsAccount")
+    @Autowired // Autowired Annotation used to inject dependencies
+    @Qualifier("savingsAccount") // Qualifier Annotation used to specify which bean to injects
     protected Account account;
     protected long contactNo;
     protected String email;

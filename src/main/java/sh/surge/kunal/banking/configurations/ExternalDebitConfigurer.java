@@ -10,6 +10,8 @@ import sh.surge.kunal.banking.models.Transaction;
 public class ExternalDebitConfigurer {
 	
 	@Bean(name = "externalDebitTransaction")
+    // Bean Annotation used to mark the method as a bean
+    // name = "externalDebitTransaction" is used to give a name to the bean
 	public Transaction getExternalDebitTransaction() {
 		return new ExternalDebitTransaction();
 	}
